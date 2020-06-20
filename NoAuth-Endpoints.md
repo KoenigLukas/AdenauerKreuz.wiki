@@ -18,7 +18,7 @@ This endpoint is used to authenticate and generate a token for an already regist
 
 ##### Body:
 
- ```json
+ ```
  {
 	 username:"username"
 	 password:"SHA-256 password"
@@ -56,7 +56,7 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```json
+ ```
  {
 	 err_message:"error message"
  }
