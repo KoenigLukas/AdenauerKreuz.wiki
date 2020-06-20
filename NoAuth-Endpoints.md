@@ -43,7 +43,7 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```json
+ ```
  {
 	 token:"Encoded JWT-Token"
  }
@@ -74,7 +74,7 @@ This endpoint is used to register a new user and generate authentification
 
 ##### Body:
 
- ```json
+ ```
  {
 	 username_check:boolean	//callback of /api/v1/check/userAvailable/{id}
 	 email_check: boolean 	//callback of /api/v1/check/emailAvailable/{id}
@@ -105,7 +105,7 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```json
+ ```
  {
 	 token:"Encoded JWT-Token"
  }
@@ -119,7 +119,7 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```json
+ ```
  {
 	 err_message:"error message"
  	email_check: boolean
@@ -135,7 +135,7 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```json
+ ```
  {
 	 err_message:"error message"
  }
@@ -159,7 +159,7 @@ This Endpoint is used to check if the Email/Username the Client is trying to reg
 |Content-Type|application/json|
 
 ##### Body: 
-```json
+```
 {
 	available: boolean
 }
@@ -173,7 +173,7 @@ This Endpoint is used to check if the Email/Username the Client is trying to reg
 
 ##### Body:
 
- ```json
+ ```
  {
 	 err_message:"error message"
  }
