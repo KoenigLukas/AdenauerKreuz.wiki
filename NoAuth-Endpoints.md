@@ -7,7 +7,7 @@
 |/api/v1/check/emailAvailable/{email}|Check if Email is available|GET|
 
 ## /api/v1/login 
-**Method: POST**
+**Method: POST**\n
 This endpoint is used to authenticate and generate a token for an already registered user.
 
 #### Request
