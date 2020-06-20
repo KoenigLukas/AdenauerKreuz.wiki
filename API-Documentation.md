@@ -6,7 +6,7 @@
 |/api/v1/check/userAvailable/{username}|Check if Username is available|GET|
 |/api/v1/check/emailAvailable/{email}|Check if Email is available|GET|
 
-## Endpoints with Auth
+## [Auth Endpoints](Auth-Endpoints)
 |URL|Endpoint|Type|
 |--|--|--|
 |/api/v1/list/create|Create List  |POST|
