@@ -6,7 +6,7 @@
 |/api/v1/check/userAvailable/{username}|Check if Username is available|GET|
 |/api/v1/check/emailAvailable/{email}|Check if Email is available|GET|
 
-### /api/v1/login 
+## /api/v1/login 
 
 This endpoint is used to authenticate and generate a token for an already registered user.
 
@@ -62,7 +62,7 @@ This Endpoint can return following StatusCodes:
  }
  ```
 
-### /api/v1/register
+## /api/v1/register
 
 This endpoint is used to register a new user and generate authentification
 
