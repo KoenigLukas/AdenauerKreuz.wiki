@@ -11,7 +11,7 @@
 |--|--|--|
 |/api/v1/list/create|Create List  |POST|
 |/api/v1/list/save|Save List  |POST|
-|/api/v1/list/get| Get All Lists|GET|
+|/api/v1/list/all| Get All Lists|GET|
 |/api/v1/list/get/{id}|Get Specific List| GET|
 |/api/v1/user/changePassword|Update User Password|PATCH|
 |/api/v1/user/changeEmail|Update User Email | PATCH|
