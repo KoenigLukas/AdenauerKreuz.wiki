@@ -234,11 +234,11 @@ This endpoint is used to add a Entry to an existing List
 {
 	"listID": int,
 	"entry": {
-			"elementID": (int) null,
-			"score": int,
-			"content": "string",
-			"connotation": boolean
-		}
+        "elementID": (int) null,
+        "score": int,
+        "content": "string",
+        "connotation": boolean
+    }
 }
  ```
 
