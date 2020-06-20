@@ -18,7 +18,7 @@ This endpoint is used to authenticate and generate a token for an already regist
 
 ##### Body:
 
- ```json
+ ```
  {
 	 "username":"string"
 	 "password":"SHA-256 string"
