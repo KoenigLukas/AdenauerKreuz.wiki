@@ -141,7 +141,7 @@ This Endpoint can return following StatusCodes:
  }
  ```
 
-### /api/v1/check/(userAvailable | emailAvailable)/{id}
+## /api/v1/check/(userAvailable | emailAvailable)/{id}
 This Endpoint is used to check if the Email/Username the Client is trying to register is available
 
 #### Response:
