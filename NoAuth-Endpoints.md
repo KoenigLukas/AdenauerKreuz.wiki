@@ -7,7 +7,7 @@
 |/api/v1/check/emailAvailable/{email}|Check if Email is available|GET|
 
 ## /api/v1/login 
-
+**Method: POST**
 This endpoint is used to authenticate and generate a token for an already registered user.
 
 #### Request
@@ -18,10 +18,10 @@ This endpoint is used to authenticate and generate a token for an already regist
 
 ##### Body:
 
- ```
+ ```json
  {
-	 username:"username"
-	 password:"SHA-256 password"
+	 "username":"string"
+	 "password":"SHA-256 string"
  }
  ```
 
@@ -43,9 +43,9 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```
+ ```json
  {
-	 token:"Encoded JWT-Token"
+	 "token":"Encoded JWT-Token String"
  }
  ```
 #### Status 400/500 Failure
@@ -56,14 +56,14 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```
+ ```json
  {
-	 err_message:"error message"
+	 "err_message":"string"
  }
  ```
 
 ## /api/v1/register
-
+**Method: POST**
 This endpoint is used to register a new user and generate authentification
 
 #### Request
@@ -74,15 +74,15 @@ This endpoint is used to register a new user and generate authentification
 
 ##### Body:
 
- ```
+ ```json
  {
-	 username_check:boolean	//callback of /api/v1/check/userAvailable/{id}
-	 email_check: boolean 	//callback of /api/v1/check/emailAvailable/{id}
-	 username:"username"
-	 email:"email address"
-	 fist_name:"first name"
-	 last_name:"last_name"
-	 password:"SHA-256 password"
+	 "username_check":boolean	//callback of /api/v1/check/userAvailable/{id}
+	 "email_check": boolean 		//callback of /api/v1/check/emailAvailable/{id}
+	 "username":"string"
+	 "email":"string"
+	 "fist_name":"string"
+	 "last_name":"string"
+	 "password":"SHA-256 string"
  }
  ```
 
@@ -107,7 +107,7 @@ This Endpoint can return following StatusCodes:
 
  ```
  {
-	 token:"Encoded JWT-Token"
+	 "token":"JWT-Token String"
  }
  ```
 
@@ -121,9 +121,9 @@ This Endpoint can return following StatusCodes:
 
  ```
  {
-	 err_message:"error message"
- 	email_check: boolean
- 	username_check: boolean
+	 "err_message":"string"
+ 	"email_check": boolean
+ 	"username_check": boolean
  }
  ```
  
@@ -137,11 +137,12 @@ This Endpoint can return following StatusCodes:
 
  ```
  {
-	 err_message:"error message"
+	 "err_message":"string"
  }
  ```
 
 ## /api/v1/check/(userAvailable | emailAvailable)/{id}
+**Method: GET**
 This Endpoint is used to check if the Email/Username the Client is trying to register is available
 
 #### Response:
@@ -161,7 +162,7 @@ This Endpoint is used to check if the Email/Username the Client is trying to reg
 ##### Body: 
 ```
 {
-	available: boolean
+	"available": boolean
 }
 ```
 
@@ -175,6 +176,6 @@ This Endpoint is used to check if the Email/Username the Client is trying to reg
 
  ```
  {
-	 err_message:"error message"
+	 "err_message":"string"
  }
  ```
