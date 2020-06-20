@@ -43,7 +43,7 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```json
+ ```
  {
 	 "token":"Encoded JWT-Token String"
  }
@@ -74,7 +74,7 @@ This endpoint is used to register a new user and generate authentification
 
 ##### Body:
 
- ```json
+ ```
  {
 	 "username_check":boolean	//callback of /api/v1/check/userAvailable/{id}
 	 "email_check": boolean 		//callback of /api/v1/check/emailAvailable/{id}
