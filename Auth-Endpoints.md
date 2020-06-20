@@ -118,24 +118,24 @@ This endpoint is used to get all Lists of a User
 {
 	"count":  int,
 	"lists":  [
-			{
-			"listID":  int,
-			"name":  "string",
-			"elements":  [
-					{
-						"elementID":  int,
-						"score":  int,
-						"Content":  "string",
-						"connotation":  boolean
-					},
-					{
-						...
-					}
-				]
-			},
-			{
-				...
-			}
+        {
+        "listID":  int,
+        "name":  "string",
+        "elements":  [
+                {
+                    "elementID":  int,
+                    "score":  int,
+                    "Content":  "string",
+                    "connotation":  boolean
+                },
+                {
+                    ...
+                }
+            ]
+        },
+        {
+            ...
+        }
 	]
 }
  ```
@@ -187,15 +187,15 @@ This endpoint is used to get a specific List by its ID
 	"listID": int,
 	"name": "string",
 	"elements": [
-			{
-				"elementID": int,
-				"score": int,
-				"Content": "string",
-				"connotation": boolean
-			},
-			{
-				...
-			}
+        {
+            "elementID": int,
+            "score": int,
+            "Content": "string",
+            "connotation": boolean
+        },
+        {
+            ...
+        }
 	]
 }
  ```
@@ -302,11 +302,11 @@ This endpoint is used to update an existing List Entry
 {
 	"listID": int,
 	"entry": {
-			"elementID": int,
-			"score": int,
-			"content": "string",
-			"connotation": boolean
-		}
+        "elementID": int,
+        "score": int,
+        "content": "string",
+        "connotation": boolean
+    }
 }
  ```
 
