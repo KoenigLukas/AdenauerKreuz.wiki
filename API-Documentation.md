@@ -7,12 +7,14 @@
 ## Endpoints with Auth
 |URL|Endpoint|Type|
 |--|--|--|
-|/api/v1/saveList  |Save List  |Post|
-|/api/v1/getLists| Get All Lists|GET|
-|/api/v1/getList/{id}|Get Specific List| GET|
+|/api/v1/list/create|Create List  |POST|
+|/api/v1/list/save|Save List  |POST|
+|/api/v1/list/get| Get All Lists|GET|
+|/api/v1/list/get/{id}|Get Specific List| GET|
 |/api/v1/user/changePassword|Update User Password|PATCH|
 |/api/v1/user/changeEmail|Update User Email | PATCH|
 |/api/v1/user/delete|Delete User Data|DELETE|
+
 
 
 
