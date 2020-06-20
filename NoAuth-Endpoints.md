@@ -7,7 +7,7 @@
 |/api/v1/check/emailAvailable/{email}|Check if Email is available|GET|
 
 ## /api/v1/login 
-**Method: POST**\n
+**Method: POST**  
 This endpoint is used to authenticate and generate a token for an already registered user.
 
 #### Request
@@ -56,14 +56,14 @@ This Endpoint can return following StatusCodes:
 
 ##### Body:
 
- ```json
+ ```
  {
 	 "err_message":"string"
  }
  ```
 
 ## /api/v1/register
-**Method: POST**
+**Method: POST**  
 This endpoint is used to register a new user and generate authentification
 
 #### Request
@@ -142,7 +142,7 @@ This Endpoint can return following StatusCodes:
  ```
 
 ## /api/v1/check/(userAvailable | emailAvailable)/{id}
-**Method: GET**
+**Method: GET**  
 This Endpoint is used to check if the Email/Username the Client is trying to register is available
 
 #### Response:
