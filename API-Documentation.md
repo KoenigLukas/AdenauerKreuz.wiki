@@ -14,10 +14,10 @@
 |/api/v1/list/get/{id}|Get Specific List| GET|
 |/api/v1/list/entry/add|Add List Entry  |POST|
 |/api/v1/list/entry/edit|Edit List Entry |PUT|
-|/api/v1/user/changePassword|Update User Password|PATCH|
-|/api/v1/user/changeEmail|Update User Email | PATCH|
+|/api/v1/list/entry/delete|Delete List Entry |DELETE|
+|/api/v1/user/change/password|Update User Password|PATCH|
+|/api/v1/user/change/email|Update User Email | PATCH|
 |/api/v1/user/delete|Delete User Data|DELETE|
-
 
 
 
