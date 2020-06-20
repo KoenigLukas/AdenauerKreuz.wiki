@@ -1,4 +1,4 @@
-## Endpoints without Auth
+## [NoAuth Endpoints](NoAuth-Endpoints)
 |URL|Endpoint|Type|
 |--|--|--|
 |/api/v1/login|Login  |POST|
