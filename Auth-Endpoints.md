@@ -22,7 +22,7 @@ The value needs to be **"Bearer " + JsonWebToken**.
 
 
 ### Invalid/Missing JWT-Token
-In case of an missing or invalid Token **403 Forbidden** will be returned.
+In case of an missing or invalid Token **401 Unauthorized** will be returned.
 
 
 ## /api/v1/list/create
@@ -50,7 +50,7 @@ This endpoint is used to create a new AdenauerKreuz List and receive its ID in r
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 
@@ -101,7 +101,7 @@ This endpoint is used to get all Lists of a User
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 
@@ -169,7 +169,7 @@ This endpoint is used to get a specific List by its ID
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 
@@ -247,7 +247,7 @@ This endpoint is used to add a Entry to an existing List
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 
@@ -315,7 +315,7 @@ This endpoint is used to update an existing List Entry
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 
@@ -377,7 +377,7 @@ This endpoint is used to delete an existing List Entry
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 #### Status 400/500 Failure
@@ -419,7 +419,7 @@ This endpoint is used to delete an existing List Entry
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 #### Status 400/500 Failure
@@ -461,7 +461,7 @@ This endpoint is used to delete an existing List Entry
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |409|Conflict|Email already Exists or not Valid
 |500|Internal Server Error| Serverside Error
 
@@ -495,7 +495,7 @@ This endpoint is used to delete an existing List Entry
 |--|--|--|
 |  200|OK  |Successful Request|
 |400|Bad Request| Malformed Request|
-|403|Forbidden|Invalid/Missing JWT|
+|401|Unauthorized|Invalid/Missing JWT|
 |500|Internal Server Error| Serverside Error
 
 #### Status 400/500 Failure
