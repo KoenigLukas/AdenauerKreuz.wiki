@@ -410,7 +410,8 @@ This endpoint is used to delete an existing List Entry
 
  ```  
 {
-	"password":"SHA-256 string"
+	"old_password":"SHA-256 string"
+    "new_password":"SHA-256 string"
 }
  ```
 
@@ -452,7 +453,8 @@ This endpoint is used to delete an existing List Entry
 
  ```  
 {
-	"email":"string"
+	"old_email":"string"
+    "new_email":"string"
 }
  ```
 
