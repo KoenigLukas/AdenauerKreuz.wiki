@@ -12,6 +12,7 @@
 |/api/v1/list/create|Create List  |POST|
 |/api/v1/list/all| Get All Lists|GET|
 |/api/v1/list/get/{id}|Get Specific List| GET|
+|/api/v1/list/delete/{id}|Delete List|DELETE|
 |/api/v1/list/entry/add|Add List Entry  |POST|
 |/api/v1/list/entry/edit|Edit List Entry |PUT|
 |/api/v1/list/entry/delete|Delete List Entry |DELETE|
