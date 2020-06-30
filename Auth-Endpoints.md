@@ -219,6 +219,12 @@ This endpoint is used to get a specific List by its ID
 **Method: DELETE**  
 This Endpoint is used to delete a List and its Elements  
 
+#### Request
+##### Header:
+|Key|Value|
+|-|-|
+|Authorization|Bearer JWT-Token|
+
 #### Response
 | Code | Name |Reason|
 |--|--|--|
