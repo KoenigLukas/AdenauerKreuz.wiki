@@ -4,6 +4,7 @@
 |/api/v1/list/create|Create List  |POST|
 |/api/v1/list/all| Get All Lists|GET|
 |/api/v1/list/get/{id}|Get Specific List| GET|
+|/api/v1/list/delete/{id}|Delete List|DELETE|
 |/api/v1/list/entry/add|Add List Entry  |POST|
 |/api/v1/list/entry/edit|Edit List Entry |PUT|
 |/api/v1/list/entry/delete|Delete List Entry |DELETE|
@@ -214,6 +215,37 @@ This endpoint is used to get a specific List by its ID
  }
  ```
 
+## /api/v1/list/delete/{id}
+**Method: DELETE**  
+This Endpoint is used to delete a List and its Elements  
+
+#### Response
+| Code | Name |Reason|
+|--|--|--|
+|  200|OK  |Successful Request|
+|400|Bad Request| Malformed Request|
+|401|Unauthorized|Invalid/Missing JWT|
+|500|Internal Server Error| Serverside Error
+
+#### Status 400/500 Failure
+##### Header: 
+|Key|Value|
+|-|-|
+|Content-Type|application/json|
+
+##### Body:
+
+ ```  
+ {
+	 err_message:"string"
+ }
+ ```
+
+#### Request
+##### Header:
+|Key|Value|
+|-|-|
+|Authorization|Bearer JWT-Token|
 
 ## /api/v1/list/entry/add
 **Method: POST**  
